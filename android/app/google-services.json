@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498693108282",
+    "project_id": "foodrescue-2491e",
+    "storage_bucket": "foodrescue-2491e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498693108282:android:a55be2a774cd6b41fcbb03",
+        "android_client_info": {
+          "package_name": "com.example.foodrescue"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcUUlZ518nUq6hzFfappzn3Z1M0wuJo5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
